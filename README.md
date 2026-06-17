@@ -1,3 +1,12 @@
+> Quetzal LinkPatch build
+>
+> This repository contains a full VBA-M source tree with a local network-link
+> patch for testing Pokemon Quetzal over TCP cable link/Radmin VPN. The changes
+> are integrated in the source, mainly in `src/core/gba/gbaLink.cpp`, with
+> default link settings adjusted for more conservative online testing.
+>
+> See `doc/quetzal-network-link.md` for the test plan and technical notes.
+
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
